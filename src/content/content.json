@@ -1,0 +1,580 @@
+{
+  "settings": {
+    "showPlaceholders": true
+  },
+  "seo": {
+    "title": "Soustin Roy — Creative Developer, Designer & Builder",
+    "description": "Soustin Roy is a developer, designer and creative technologist building digital experiences at the intersection of technology, design and ideas.",
+    "shareDescription": "Building experiences at the intersection of technology, design and ideas.",
+    "image": "/assets/og-image.jpg",
+    "siteUrl": "https://soustin0502.github.io/soustin-portfolio/"
+  },
+  "site": {
+    "name": "Soustin Roy",
+    "firstName": "Soustin",
+    "lastName": "Roy",
+    "descriptor": [
+      "Creative Developer",
+      "Designer",
+      "Builder"
+    ],
+    "roleLine": [
+      "Developer.",
+      "Designer.",
+      "Creative Technologist."
+    ],
+    "intro": "A developer, designer and creative technologist exploring the intersection of technology, design and ideas.",
+    "statement": {
+      "lead": [
+        "Building",
+        "Experiences"
+      ],
+      "bridge": "At the intersection of",
+      "focus": [
+        "Technology,",
+        "Design &",
+        "Ideas."
+      ]
+    },
+    "details": [
+      {
+        "label": "Studying",
+        "value": "Computer Science"
+      },
+      {
+        "label": "At",
+        "value": "South Asian University"
+      }
+    ],
+    "email": "soustinroy.del@gmail.com",
+    "socials": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "handle": "Soustin0502",
+        "url": "https://github.com/Soustin0502"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "handle": null,
+        "url": "https://www.linkedin.com/in/soustin-roy-4b28a0426/"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "handle": "its_sr0y.exe",
+        "url": "https://www.instagram.com/its_sr0y.exe/"
+      }
+    ],
+    "heroCta": "Explore my work",
+    "portraitAlt": "Portrait of Soustin Roy — curly black hair, clear-framed glasses and a black denim jacket, resting his head on one hand."
+  },
+  "sections": [
+    {
+      "id": "top",
+      "label": "Intro",
+      "inNav": false
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "inNav": true
+    },
+    {
+      "id": "work",
+      "label": "Work",
+      "inNav": true
+    },
+    {
+      "id": "capabilities",
+      "label": "Capabilities",
+      "inNav": true
+    },
+    {
+      "id": "journey",
+      "label": "Journey",
+      "inNav": true
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "inNav": true
+    }
+  ],
+  "about": {
+    "kicker": "Identity & philosophy",
+    "headline": [
+      "I build where",
+      "code, craft",
+      "& curiosity",
+      "overlap."
+    ],
+    "pull": "Design and engineering were never separate phases for me — they are two ways of asking the same question.",
+    "blocks": [
+      {
+        "title": "Background",
+        "body": "I'm a Computer Science undergraduate at South Asian University, working across web development, visual design and creative coding — usually all inside the same project."
+      },
+      {
+        "title": "What I make",
+        "body": "Interactive experiences, products that try to solve real problems, and visual identities with a point of view — from a civic incident platform to a scam-detection concept and a café brand."
+      },
+      {
+        "title": "Approach",
+        "body": "I sketch with code, prototype with motion and keep asking whether something is useful before asking whether it is impressive. The best ideas tend to show up in the gap between disciplines."
+      },
+      {
+        "title": "Now exploring",
+        "body": "Interactive 3D on the web, explainable AI in products like VIVEQ, and how civic tools like CivicLens can earn people’s trust."
+      }
+    ],
+    "photo": "/assets/portrait-about.webp",
+    "photoAlt": "Soustin Roy, photographed outdoors in a black denim jacket and clear-framed glasses.",
+    "photoCaption": "Fig. 01 — Portrait"
+  },
+  "work": {
+    "title": [
+      "A universe",
+      "of ideas"
+    ],
+    "caption": "Every project is a different part of the journey. Hover to inspect, click to enter.",
+    "captionTouch": "Every project is a different part of the journey. Swipe the wheel to explore, tap to enter."
+  },
+  "projects": [
+    {
+      "id": "civiclens",
+      "title": "CivicLens",
+      "tagline": "See the issue. Track the action.",
+      "summary": "A civic reporting and incident management platform.",
+      "category": "Development / Civic Technology",
+      "disciplines": [
+        "development"
+      ],
+      "tech": [
+        {
+          "label": "React",
+          "group": "react"
+        },
+        {
+          "label": "TypeScript",
+          "group": "typescript"
+        },
+        {
+          "label": "Supabase",
+          "group": "supabase"
+        },
+        {
+          "label": "Leaflet",
+          "group": "other"
+        },
+        {
+          "label": "OpenStreetMap",
+          "group": "other"
+        }
+      ],
+      "year": "2026",
+      "context": "Smart India Hackathon 2026 · Software track",
+      "overview": "A real-time, community-powered civic issue reporting and resolution platform — a closed loop that connects citizens, civic authorities and field workers.",
+      "description": "CivicLens treats a report as the start of an action chain rather than the end of a complaint. Every issue carries location, category, evidence and severity, moves from citizen to authority to field worker, and is only closed once the resolution has been verified.",
+      "role": null,
+      "problem": "The problem isn't reporting — it's what happens after. Duplicate complaints create extra work, backlogs build up, and a ticket marked “resolved” isn't proof that the work was done.",
+      "solution": "A pipeline of Report → Assess → Assign → Resolve → Verify. Related reports are consolidated into a single incident, routed with clear ownership, and closed only after field workers submit after-work evidence that the authority reviews.",
+      "features": [
+        "Location-based reporting with category, evidence and severity",
+        "Consolidation of duplicate reports into one actionable incident",
+        "Accountable assignment from authority to field worker",
+        "Proof-of-resolution: after-work evidence reviewed before closure",
+        "Role-specific workspaces for citizens, authorities and field workers",
+        "Map views built on Leaflet and OpenStreetMap"
+      ],
+      "note": null,
+      "links": {
+        "github": "https://github.com/Soustin0502/CivicLens-SIH-2026-SAU",
+        "live": null
+      },
+      "media": {
+        "cover": "civic",
+        "screenshots": []
+      },
+      "accent": "#FFB347"
+    },
+    {
+      "id": "viveq",
+      "title": "VIVEQ",
+      "tagline": "See through deception.",
+      "summary": "An AI-assisted scam coercion detection startup concept.",
+      "category": "Creative Technology / Product Design",
+      "disciplines": [
+        "creative-technology",
+        "design"
+      ],
+      "tech": [
+        {
+          "label": "React",
+          "group": "react"
+        },
+        {
+          "label": "TypeScript",
+          "group": "typescript"
+        },
+        {
+          "label": "Tailwind CSS",
+          "group": "other"
+        },
+        {
+          "label": "TanStack",
+          "group": "other"
+        },
+        {
+          "label": "Capacitor",
+          "group": "other"
+        }
+      ],
+      "year": "2026",
+      "context": "Eureka! 2026 · AI & Deeptech track · Proof of concept",
+      "overview": "A privacy-first AI platform concept designed to help protect people from digital-arrest and financial scams in real time.",
+      "description": "VIVEQ proposes an additional safety layer that analyses conversational, screen and behavioural signals to identify escalating scam patterns and give explainable risk assessments. The interactive prototype demonstrates the experience through a controlled digital-arrest scam simulation.",
+      "role": null,
+      "problem": "Digital-arrest and government-impersonation scams coerce people through authority impersonation, criminal allegations, fake warrants, secrecy, urgency, forced isolation and financial demands.",
+      "solution": "A multimodal risk engine combines audio, on-screen text and behavioural signals into an explainable risk score that escalates from Low to Caution, Suspicious and Critical (18 → 37 → 68 → 94 in the simulation), followed by a clear warning and user-controlled actions.",
+      "features": [
+        "Progressive scam-risk escalation",
+        "Multimodal signal analysis concept",
+        "Explainable risk scoring",
+        "Critical-risk warnings",
+        "Independent verification flow",
+        "Incident reporting with consent",
+        "Privacy-first product principles",
+        "User-controlled safety actions"
+      ],
+      "note": "The current prototype is a controlled simulation. It does not perform real-time call interception, production AI analysis, payment blocking or transmission of user data.",
+      "links": {
+        "github": "https://github.com/Soustin0502/viveq-prototype-v2",
+        "live": null
+      },
+      "media": {
+        "cover": "signal",
+        "screenshots": []
+      },
+      "accent": "#C52B1D"
+    },
+    {
+      "id": "diwaari-bistro",
+      "title": "Diwaari Bistro",
+      "tagline": null,
+      "summary": "A café branding and digital experience concept.",
+      "category": "Branding / Design",
+      "disciplines": [
+        "design"
+      ],
+      "tech": [],
+      "year": null,
+      "context": null,
+      "overview": "A café branding and digital experience concept.",
+      "description": null,
+      "role": null,
+      "problem": null,
+      "solution": null,
+      "features": [],
+      "note": null,
+      "links": {
+        "github": null,
+        "live": null
+      },
+      "media": {
+        "cover": "bistro",
+        "screenshots": []
+      },
+      "accent": "#FFD58A"
+    },
+    {
+      "id": "gallereee",
+      "title": "Gallereee / Shadow Accord",
+      "tagline": null,
+      "summary": "A creative digital experience.",
+      "category": "Creative Development",
+      "disciplines": [
+        "creative-technology"
+      ],
+      "tech": [],
+      "year": null,
+      "context": null,
+      "overview": "A creative digital experience.",
+      "description": null,
+      "role": null,
+      "problem": null,
+      "solution": null,
+      "features": [],
+      "note": null,
+      "links": {
+        "github": null,
+        "live": null
+      },
+      "media": {
+        "cover": "gallery",
+        "screenshots": []
+      },
+      "accent": "#A69C8D"
+    }
+  ],
+  "capabilities": {
+    "title": [
+      "A toolkit,",
+      "not a ranking."
+    ],
+    "intro": "No percentages — just the tools I reach for. Hover or tap a skill to trace it to the work.",
+    "groups": [
+      {
+        "id": "development",
+        "title": "Development",
+        "note": "Interfaces and products, typed end to end.",
+        "items": [
+          {
+            "label": "React",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "JavaScript",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "TypeScript",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "Python",
+            "evidence": []
+          },
+          {
+            "label": "HTML",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "CSS",
+            "evidence": [
+              "site"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Design",
+        "note": "Layouts, identities and prototypes.",
+        "items": [
+          {
+            "label": "Figma",
+            "evidence": []
+          },
+          {
+            "label": "Affinity",
+            "evidence": []
+          },
+          {
+            "label": "Canva",
+            "evidence": []
+          },
+          {
+            "label": "Framer",
+            "evidence": []
+          }
+        ]
+      },
+      {
+        "id": "creative",
+        "title": "Creative",
+        "note": "Making things feel like something.",
+        "items": [
+          {
+            "label": "Visual design",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "Branding",
+            "evidence": [
+              "diwaari-bistro"
+            ]
+          },
+          {
+            "label": "Video editing",
+            "evidence": []
+          },
+          {
+            "label": "Motion design",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "Visual storytelling",
+            "evidence": []
+          }
+        ]
+      },
+      {
+        "id": "technology",
+        "title": "Technology",
+        "note": "The stack behind the experiences.",
+        "items": [
+          {
+            "label": "Supabase",
+            "evidence": []
+          },
+          {
+            "label": "Three.js",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "GSAP",
+            "evidence": [
+              "site"
+            ]
+          },
+          {
+            "label": "GitHub",
+            "evidence": []
+          }
+        ]
+      }
+    ]
+  },
+  "journey": {
+    "aside": "Chapters, not a CV",
+    "title": [
+      "The story",
+      "so far."
+    ],
+    "intro": "Milestones that shaped how I build — told in the order they matter to me, not as an employment history.",
+    "items": [
+      {
+        "id": "warp",
+        "title": "WarP — The Computer Club",
+        "context": null,
+        "date": null,
+        "body": null,
+        "tags": [
+          "Community",
+          "Computing"
+        ]
+      },
+      {
+        "id": "competitions",
+        "title": "Technical competitions & hackathons",
+        "context": "Smart India Hackathon 2026 · Software track",
+        "date": "2026",
+        "body": "Building under pressure. CivicLens was developed and pitched for the Smart India Hackathon 2026 internal round at South Asian University, as a team of six.",
+        "tags": [
+          "SIH 2026",
+          "Hackathons",
+          "Pitching"
+        ],
+        "projectId": "civiclens"
+      },
+      {
+        "id": "design-projects",
+        "title": "Design & creative projects",
+        "context": "Branding · Creative development",
+        "date": null,
+        "body": "Brand and experience concepts that sit closer to craft than code — including Diwaari Bistro and Gallereee / Shadow Accord.",
+        "tags": [
+          "Branding",
+          "Visual design"
+        ],
+        "projectId": "diwaari-bistro"
+      },
+      {
+        "id": "eureka",
+        "title": "Eureka! 2026 — VIVEQ",
+        "context": "AI & Deeptech track · Proof of concept",
+        "date": "2026",
+        "body": "Took VIVEQ — a privacy-first concept for detecting scam coercion — into Eureka! 2026 with a team of seven from South Asian University, backed by an interactive prototype.",
+        "tags": [
+          "Startup",
+          "AI",
+          "Product"
+        ],
+        "projectId": "viveq"
+      },
+      {
+        "id": "sau",
+        "title": "South Asian University",
+        "context": "B.Tech · Computer Science",
+        "date": null,
+        "body": "Where I study Computer Science — and where CivicLens and VIVEQ were built with my teammates.",
+        "tags": [
+          "Education",
+          "Computer Science"
+        ]
+      },
+      {
+        "id": "experiments",
+        "title": "Personal experimentation",
+        "context": "Ongoing",
+        "date": null,
+        "body": "Creative coding, interactive 3D for the web and side projects — including this portfolio, built with React Three Fiber, GSAP and custom shaders.",
+        "tags": [
+          "Creative coding",
+          "WebGL",
+          "Motion"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "aside": "Open to ideas",
+    "title": [
+      "Have an idea?",
+      "Let's build",
+      "something",
+      "extraordinary."
+    ],
+    "primaryLabel": "Start a conversation",
+    "credit": "Built with React, Three.js & GSAP"
+  },
+  "band": [
+    "Developer",
+    "Designer",
+    "Creative Technologist",
+    "Builder"
+  ],
+  "labels": {
+    "workHint": "Hover a node to inspect · Click to enter",
+    "workCount": "projects in orbit",
+    "workEmptyTitle": "Nothing in orbit here yet",
+    "workEmptyBody": "No project matches this combination of filters.",
+    "workEmptyReset": "Reset filters",
+    "filterDiscipline": "Discipline",
+    "filterTech": "Technology",
+    "projectOverview": "Overview",
+    "projectCategory": "Category",
+    "projectTech": "Technologies",
+    "projectRole": "Role & contribution",
+    "projectLinks": "Links",
+    "projectGithub": "GitHub repository",
+    "projectLive": "Live project",
+    "projectProblemSection": "Problem & approach",
+    "projectProblem": "The problem",
+    "projectApproach": "The approach",
+    "projectFeatures": "Features",
+    "projectMedia": "Media",
+    "projectNext": "Next in orbit",
+    "capabilitiesSite": "You're looking at it",
+    "contactSayHello": "Say hello",
+    "contactElsewhere": "Elsewhere",
+    "contactGithubFallback": "Find me on GitHub",
+    "contactBackToTop": "Back to top ↑"
+  }
+}

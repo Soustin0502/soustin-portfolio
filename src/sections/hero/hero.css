@@ -1,0 +1,199 @@
+/* Hero geometry. The hero is a size container so every layer scales with
+   the box (cqw / cqh) rather than the raw viewport — this keeps the halo,
+   portrait and typography locked together at any aspect ratio. */
+
+.hero {
+  container-type: size;
+  position: relative;
+  height: 100svh;
+  min-height: 600px;
+  overflow: clip;
+  isolation: isolate;
+  background:
+    radial-gradient(60cqh 60cqh at 52cqw 50cqh, rgb(255 140 40 / 0.16), transparent 70%),
+    var(--color-ink);
+
+  /* Portrait scale and the halo that contains it. The face (45% down the
+     frame) lands at 50cqh; the halo radius is 40cqh — as large as the frame
+     allows while the hair stays inside the ring. */
+  --ph: 124cqh;          /* rendered portrait height */
+  --face-x: 52cqw;       /* where the face centre lands */
+  --pb: -18.2cqh;        /* portrait bottom offset → face at 50cqh */
+  --halo-k: 0.323;       /* halo radius ÷ portrait height (read by JS too) */
+}
+
+/* The portrait lives inside the halo: its box is masked to the ring's circle
+   (centred on the face, FACE = 53% / 45% of the frame) with a soft inner edge. */
+.hero-portrait {
+  position: absolute;
+  height: var(--ph);
+  aspect-ratio: 1086 / 1448;
+  left: calc(var(--face-x) - var(--ph) * 0.75 * 0.53);
+  bottom: var(--pb);
+  z-index: 3;
+  --clip-r: calc(var(--ph) * var(--halo-k) - 2px);
+  -webkit-mask-image: radial-gradient(circle var(--clip-r) at 53% 45%, #000 calc(100% - 22px), transparent 100%);
+  mask-image: radial-gradient(circle var(--clip-r) at 53% 45%, #000 calc(100% - 22px), transparent 100%);
+}
+
+/* Lower arc of the halo, drawn in front of the body. Positioned by JS. */
+.hero-front-arc {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  width: var(--arc-d, 0px);
+  height: var(--arc-d, 0px);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  border: 1.5px solid rgb(255 228 178 / 0.95);
+  box-shadow:
+    0 0 5px 1px rgb(255 196 110 / 0.9),
+    0 0 26px 3px rgb(255 150 50 / 0.45),
+    inset 0 0 5px 1px rgb(255 196 110 / 0.8),
+    inset 0 0 26px 3px rgb(255 150 50 / 0.3);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 60%, #000 78%);
+  mask-image: linear-gradient(to bottom, transparent 60%, #000 78%);
+  will-change: transform, opacity;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-front-arc { opacity: 1; }
+}
+
+.hero-portrait img,
+.hero-portrait .layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Light layers clipped to the subject's silhouette */
+.hero-portrait .silhouette {
+  -webkit-mask-image: var(--cutout);
+  mask-image: var(--cutout);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.hero-name {
+  position: absolute;
+  left: calc(var(--gutter) + 1.2cqw);
+  /* never rise into the descriptor line on short viewports */
+  top: max(21.5cqh, calc(var(--nav-h) + 92px));
+  font-size: min(13.2cqw, 25cqh);
+  pointer-events: none;
+}
+.hero-name .line {
+  display: block;
+  transform: skewX(-8deg) scaleY(1.24);
+  transform-origin: 0 100%;
+  line-height: 0.8;
+}
+.hero-name .roy {
+  margin-left: 0.62em;
+  margin-top: 0.06em;
+}
+
+.hero-statement {
+  position: absolute;
+  right: var(--gutter);
+  top: 19cqh;
+  text-align: right;
+  z-index: 6;
+}
+
+.hero-descriptor {
+  position: absolute;
+  left: calc(var(--gutter) + 0.2cqw);
+  top: max(calc(var(--nav-h) + 40px), 14cqh);
+  z-index: 6;
+}
+
+.hero-intro {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 22cqh;
+  width: min(300px, 26cqw);
+  z-index: 6;
+}
+
+.hero-details {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 6cqh;
+  z-index: 6;
+}
+
+.hero-cta {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 6cqh;
+  z-index: 6;
+}
+
+.hero-cue {
+  position: absolute;
+  left: var(--gutter);
+  top: 55cqh;
+  z-index: 6;
+}
+
+@media (max-width: 1023px) {
+  .hero {
+    --ph: 104cqh;
+    --face-x: 52cqw;
+    --pb: -9.2cqh;
+    --halo-k: 0.33;
+  }
+  .hero-name { font-size: min(15cqw, 22cqh); }
+  .hero-intro { width: min(280px, 40cqw); bottom: 20cqh; }
+}
+
+/* Portrait-orientation tablets: size the portrait from the width so the
+   halo fits the frame, and keep the face just below the vertical centre. */
+@media (min-width: 768px) and (max-width: 1023px) and (orientation: portrait) {
+  .hero {
+    --ph: min(84cqh, 121cqw);
+    --pb: calc(44cqh - 0.55 * var(--ph));
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 560px;
+    /* on phones the halo runs slightly past the screen edges so the
+       figure can stay large */
+    --ph: 86cqh;
+    /* centred on narrow phones; on wider small screens the halo slides right
+       until it meets the right margin, balancing the name and intro on the left */
+    --face-x: max(50cqw, calc(100cqw - var(--gutter) - var(--ph) * var(--halo-k) - 2cqw));
+    --pb: -5.3cqh;
+    --halo-k: 0.3;
+    background:
+      radial-gradient(50cqh 50cqh at var(--face-x) 52cqh, rgb(255 140 40 / 0.16), transparent 70%),
+      var(--color-ink);
+  }
+  .hero-name {
+    font-size: min(22.5cqw, 17cqh);
+    top: calc(var(--nav-h) + 52px);
+    left: calc(var(--gutter) - 0.04em);
+  }
+  .hero-name .roy { margin-left: 0.9em; }
+  .hero-descriptor {
+    top: calc(var(--nav-h) + 14px);
+    right: var(--gutter);
+  }
+  .hero-descriptor p { letter-spacing: 0.2em; }
+  .hero-intro {
+    width: min(250px, 64cqw);
+    bottom: calc(13cqh + 40px);
+  }
+  .hero-cue { display: none; }
+  .hero-cta {
+    left: var(--gutter);
+    right: auto;
+    bottom: 5cqh;
+  }
+}
