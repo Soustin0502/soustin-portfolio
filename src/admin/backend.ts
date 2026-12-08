@@ -55,6 +55,8 @@ const base64ToText = (b: string) => new TextDecoder().decode(Uint8Array.from(ato
 /* ─────────────────────────────── local ─────────────────────────────── */
 
 export async function detectLocal(): Promise<boolean> {
+  // the save endpoints only exist on the dev server
+  if (!import.meta.env.DEV) return false
   try {
     const r = await fetch('/__admin/status', { cache: 'no-store' })
     if (!r.ok || !r.headers.get('content-type')?.includes('json')) return false
