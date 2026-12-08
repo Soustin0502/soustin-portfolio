@@ -8,6 +8,7 @@ import { useFinePointer, useInView, useIsMobile, useReducedMotion } from '../../
 import { qualitySettings } from '../../lib/quality'
 import { scrollToId } from '../../lib/scroll'
 import { HeroPortrait } from './HeroPortrait'
+import { useReveal } from '../../lib/useReveal'
 import { Embers } from './Embers'
 import { useHaloGeometry, useHeroMotion } from './useHeroMotion'
 
@@ -31,6 +32,7 @@ export function Hero() {
   useHeroMotion({ root, reduced, parallax: fine, active: inView })
 
   return (
+    <>
     <section
       id="top"
       ref={root}
@@ -175,5 +177,41 @@ export function Hero() {
       {/* Seam into the next section */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 z-[5] h-[14cqh] bg-gradient-to-t from-ink to-transparent" />
     </section>
+    <HeroCoda />
+    </>
+  )
+}
+
+/**
+ * Below 768px the portrait fills the first screen, so the statement and the
+ * verified facts that sit beside it on larger screens follow it instead.
+ */
+function HeroCoda() {
+  const root = useRef<HTMLDivElement>(null)
+  useReveal(root)
+  const st = site.statement
+  return (
+    <div ref={root} className="gutter relative bg-ink pb-2 pt-4 md:hidden">
+      <p className="t-condensed">
+        <span className="sr-only">{[...st.lead, st.bridge, ...st.focus].join(' ')}</span>
+        <span aria-hidden="true" data-reveal="lines" className="flex flex-col items-end text-right">
+          {st.lead.map((l) => (
+            <SplitText key={l} text={l} mode="line" className="block text-[clamp(36px,11.5vw,64px)] font-semibold leading-[0.92] text-ivory" />
+          ))}
+          <SplitText text={st.bridge} mode="line" className="mb-[0.22em] mt-[0.2em] block text-[clamp(18px,6vw,34px)] font-medium leading-none text-ivory/90" />
+          {st.focus.map((l) => (
+            <SplitText key={l} text={l} mode="line" className="block text-[clamp(36px,11.5vw,64px)] font-semibold leading-[0.92] text-crimson" />
+          ))}
+        </span>
+      </p>
+      <dl data-reveal="stagger" className="mt-10 grid grid-cols-2 border-t border-line pt-6">
+        {site.details.map((d, i) => (
+          <div key={d.label} className={i % 2 ? 'border-l border-ivory/20 pl-5' : 'pr-5'}>
+            <dt className="t-label mb-2 text-stone">{d.label}</dt>
+            <dd className="t-condensed text-[17px] font-normal leading-tight tracking-wide text-ivory">{d.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
   )
 }

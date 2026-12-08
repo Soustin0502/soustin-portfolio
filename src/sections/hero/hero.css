@@ -177,7 +177,8 @@
   }
   .hero-name {
     font-size: min(22.5cqw, 17cqh);
-    top: calc(var(--nav-h) + 52px);
+    /* scales with the type so the tall letters never reach the descriptor */
+    top: calc(var(--nav-h) + 30px + 0.26em);
     left: calc(var(--gutter) - 0.04em);
   }
   .hero-name .roy { margin-left: 0.9em; }
