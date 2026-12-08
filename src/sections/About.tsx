@@ -87,7 +87,7 @@ export function About() {
   const last = about.headline.length - 1
 
   return (
-    <section id="about" ref={root} aria-labelledby="about-title" tabIndex={-1} className="relative overflow-x-clip bg-ink pb-[clamp(96px,14vw,200px)] pt-[clamp(80px,10vw,150px)] focus:outline-none">
+    <section id="about" ref={root} aria-labelledby="about-title" tabIndex={-1} className="relative overflow-x-clip bg-ink pb-[clamp(96px,14vw,200px)] pt-[clamp(56px,10vw,150px)] focus:outline-none">
       <div className="gutter mx-auto max-w-[var(--max)]">
         <SectionLabel id="about" aside={about.kicker} className="mb-[clamp(48px,7vw,110px)]" />
 

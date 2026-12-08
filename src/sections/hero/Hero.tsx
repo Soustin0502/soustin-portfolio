@@ -191,20 +191,20 @@ function HeroCoda() {
   useReveal(root)
   const st = site.statement
   return (
-    <div ref={root} className="gutter relative bg-ink pb-2 pt-4 md:hidden">
+    <div ref={root} className="gutter relative bg-ink pb-0 pt-1 md:hidden">
       <p className="t-condensed">
         <span className="sr-only">{[...st.lead, st.bridge, ...st.focus].join(' ')}</span>
         <span aria-hidden="true" data-reveal="lines" className="flex flex-col items-end text-right">
           {st.lead.map((l) => (
-            <SplitText key={l} text={l} mode="line" className="block text-[clamp(36px,11.5vw,64px)] font-semibold leading-[0.92] text-ivory" />
+            <SplitText key={l} text={l} mode="line" className="block text-[clamp(30px,9.4vw,52px)] font-semibold leading-[0.92] text-ivory" />
           ))}
-          <SplitText text={st.bridge} mode="line" className="mb-[0.22em] mt-[0.2em] block text-[clamp(18px,6vw,34px)] font-medium leading-none text-ivory/90" />
+          <SplitText text={st.bridge} mode="line" className="mb-[0.22em] mt-[0.2em] block text-[clamp(15px,4.9vw,28px)] font-medium leading-none text-ivory/90" />
           {st.focus.map((l) => (
-            <SplitText key={l} text={l} mode="line" className="block text-[clamp(36px,11.5vw,64px)] font-semibold leading-[0.92] text-crimson" />
+            <SplitText key={l} text={l} mode="line" className="block text-[clamp(30px,9.4vw,52px)] font-semibold leading-[0.92] text-crimson" />
           ))}
         </span>
       </p>
-      <dl data-reveal="stagger" className="mt-10 grid grid-cols-2 border-t border-line pt-6">
+      <dl data-reveal="stagger" className="mt-6 grid grid-cols-2 border-t border-line pt-4">
         {site.details.map((d, i) => (
           <div key={d.label} className={i % 2 ? 'border-l border-ivory/20 pl-5' : 'pr-5'}>
             <dt className="t-label mb-2 text-stone">{d.label}</dt>
